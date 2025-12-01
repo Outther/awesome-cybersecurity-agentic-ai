@@ -5,7 +5,7 @@
 # Awesome Cybersecurity Agentic AI
 
 ## Table of Contents
-- [MCP Servers](#mcp-servers)
+- [MCP Servers](#mcp-servers)https://github.com/Outther/jadx-mcp-plugin/blob/main/plugin%2Fsrc%2Fmain%2Fjava%2Fcom%2Fmobilehackinglab%2Fjadxplugin%2FMcpPluginOptions.java
 - [Research](#research)
 - [Tools](#tools)https://github.com/Outther/agentfence/actions
 - [Frameworks](#frameworks)
